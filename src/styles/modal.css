@@ -1,0 +1,59 @@
+.radix-overlay {
+    position: fixed;
+    inset: 0;
+    /* top‑right‑bottom‑left = 0 */
+    background: rgba(0, 0, 0, 0.55);
+    /* 55 % black */
+    backdrop-filter: blur(4px);
+    /* optional glass effect */
+    z-index: 1000;
+    /* sits above the page */
+}
+
+/* centred dialog box */
+.radix-content {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 90vw;
+    max-width: 640px;
+    /* ≈ max‑w‑lg */
+    background: var(--surface);
+    padding: 24px;
+    /*  p‑6  */
+    border-radius: 16px;
+    /* rounded‑2xl */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+    z-index: 1001;
+    /* above the overlay */
+}
+
+/* title & misc text helpers */
+.radix-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 0.75rem;
+}
+
+.radix-image {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.radix-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 1.25rem;
+    line-height: 1;
+    background: none;
+    border: 0;
+    color: var(--text-main);
+    cursor: pointer;
+}
+
+.radix-close:hover {
+    color: var(--primary-400);
+}

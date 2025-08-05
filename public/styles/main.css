@@ -1,0 +1,8 @@
+:root {
+    --page-background: #ffffff;
+}
+
+
+body {
+    background-color: var(--page-background);
+}

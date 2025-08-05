@@ -1,0 +1,121 @@
+.verify-account-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: #f8f9fa;
+}
+
+.verify-account-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.verify-content h1 {
+    color: #2c5aa0;
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.verify-content p {
+    color: #6c757d;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.verify-icon, .verify-spinner {
+    font-size: 48px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.verify-spinner {
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.verify-icon.success {
+    color: #28a745;
+}
+
+.verify-icon.error {
+    color: #dc3545;
+}
+
+.verify-content.success h1 {
+    color: #28a745;
+}
+
+.verify-content.error h1 {
+    color: #dc3545;
+}
+
+.verify-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    border: none;
+    min-width: 140px;
+}
+
+.primary-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #2563eb;
+}
+
+.secondary-btn {
+    background: #f8f9fa;
+    color: #6c757d;
+    border: 1px solid #dee2e6;
+}
+
+.secondary-btn:hover {
+    background: #e9ecef;
+    color: #495057;
+}
+
+@media (max-width: 600px) {
+    .verify-account-card {
+        padding: 30px 20px;
+        margin: 10px;
+    }
+    
+    .verify-content h1 {
+        font-size: 24px;
+    }
+    
+    .verify-actions {
+        flex-direction: column;
+    }
+    
+    .primary-btn, .secondary-btn {
+        width: 100%;
+    }
+}

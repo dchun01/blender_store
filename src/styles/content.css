@@ -1,0 +1,53 @@
+.site-main {
+    grid-area: content;
+    margin: 0;
+    padding: 2rem 1.5rem;
+    overflow-y: auto;
+    background: transparent;
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+}
+
+
+/* headings pick up the accent */
+h1,
+h2,
+h3 {
+    color: var(--primary-400);
+}
+
+/* now lavender */
+a {
+    color: var(--primary-400);
+}
+
+a:hover {
+    color: var(--primary-200);
+}
+
+/* body links */
+a {
+    color: var(--primary-400);
+    text-decoration: underline;
+}
+
+a:hover {
+    color: var(--primary-200);
+}
+
+/* optional muted text */
+.muted {
+    color: var(--text-soft);
+}
+
+/* code blocks / preformatted */
+pre,
+code {
+    font-family: var(--font-mono);
+    background: var(--surface);
+    color: var(--text-main);
+    padding: .25em .5em;
+    border-radius: 4px;
+    font-size: .9em;
+}

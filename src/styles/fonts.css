@@ -1,0 +1,56 @@
+/* src/styles/fonts.css */
+/* ─── Self‑hosted Inter ─────────────────────────────────── */
+
+/* Inter Regular 400 */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/Inter-Regular.woff2') format('woff2');
+}
+
+/* Inter Medium 500 */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../assets/fonts/Inter-Medium.woff2') format('woff2');
+}
+
+/* Inter Bold 700 */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../assets/fonts/Inter-Bold.woff2') format('woff2');
+}
+
+/* ─── Self‑hosted Orbitron ─────────────────────────────── */
+
+/* Orbitron Regular 400 */
+/* (if you really only have a .ttf, update the URL & format accordingly) */
+@font-face {
+    font-family: 'Orbitron';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/Orbitron-Regular.ttf') format('truetype');
+}
+
+:root {
+    --font-sans: "Geist Variable", Inter, system-ui, sans-serif;
+    --font-mono: "Geist Mono Variable", "JetBrains Mono", monospace;
+}
+
+body {
+    font: 16px/1.6 var(--font-sans);
+}
+
+code,
+pre {
+    font-family: var(--font-mono);
+    font-size: .95em;
+}

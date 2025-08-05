@@ -1,0 +1,33 @@
+/* ── src/styles/portfolio.css ───────────────────────────────── */
+
+/* 1 column → mobile */
+.portfolio-grid {
+    display: grid;
+    gap: 1.5rem;
+    /*  ← wider space (was 1.5rem) */
+    /* or: column-gap: 2rem;   only horizontal spacing
+         row-gap: 1rem;      only vertical spacing */
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.portfolio-grid>li {
+    /* keep this from earlier */
+    min-width: 0;
+}
+
+/* ≥ 640 px → 2 columns */
+/* @media (min-width: 640px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} */
+
+/* ≥ 960 px → 3 columns */
+/* @media (min-width: 960px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+} */

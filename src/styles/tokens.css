@@ -1,0 +1,25 @@
+/* src/styles/tokens.css */
+:root {
+    /* neutrals */
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --text-main: #e6e6e6;
+    --text-soft: #8a8c8c;
+
+    /* brand / accent */
+    --primary-200: #d4f4ff;
+    --primary-400: #61dafb;
+    --primary-600: #1089c9;
+    --primary-800: #075c8b;
+
+    --nav-accent-200: #e3d1ff;
+    --nav-accent-400: #c084ff;
+
+    --gold: #ffb547;
+    --red: #ef4444;
+
+    /* fonts */
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-display: 'Orbitron', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}

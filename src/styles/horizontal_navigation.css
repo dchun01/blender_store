@@ -1,0 +1,136 @@
+/* src/styles/navigation.css  ─ v2 */
+
+/* ------------------------------------------------------------------
+   1.  Palette tokens (keep in one place so every file can reuse them)
+   ------------------------------------------------------------------ */
+
+
+
+/* ------------------------------------------------------------------
+   2.  Navbar layout + interaction
+   ------------------------------------------------------------------ */
+.header {
+    grid-area: header;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+    padding: 0 24px;
+    background: var(--bg);
+    color: #fff;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    backdrop-filter: blur(4px);
+}
+
+.header .title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--text-main);
+    letter-spacing: .02em;
+}
+
+.header .navbar__links {
+    display: flex;
+    gap: 24px;
+}
+
+.header .navbar__links a {
+    color: var(--text-soft);
+    /* was var(--text-main) */
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color .15s ease;
+}
+
+.header .navbar__links a:hover,
+.header .navbar__links a:focus-visible {
+    color: var(--text-main);
+}
+
+.header .navbar__links .active {
+    color: var(--text-main);
+    /* off-white */
+}
+
+.header .navbar__links a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 2px;
+    background: var(--primary-400);
+    /* #61dafb */
+    border-radius: 1px;
+}
+
+.header .navbar__links a[aria-current="page"]::after {
+    content: '';
+    display: block;
+    height: 2px;
+    margin-top: 4px;
+    background: var(--primary-200);
+    border-radius: 1px;
+}
+
+/* ------------------------------------------------------------------
+   3.  Badges & generic buttons (kept from your draft)
+   ------------------------------------------------------------------ */
+.badge {
+    background: var(--red);
+    border-radius: 9999px;
+    padding: 2px 8px;
+    font-size: 12px;
+    color: #fff;
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 4px 12px;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    transition: background .15s, color .15s, border-color .15s;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: var(--gold);
+    color: #121212;
+}
+
+.btn--primary {
+    background: var(--primary-600);
+    border: none;
+    color: #fff;
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+    background: var(--primary-800);
+}
+
+.btn--small {
+    font-size: 12px;
+}
+
+.sign-up-button {
+    color: var(--text-soft);
+    /* was var(--text-main) */
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color .15s ease;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
